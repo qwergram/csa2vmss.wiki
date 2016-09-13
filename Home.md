@@ -6,7 +6,7 @@ This wiki documents the code and some other things.
 - cmdscripts\
     - [create_gold_vhd.cmd](https://github.com/qwergram/csa2vmss/wiki/create_gold_vhd.cmd)
 - psscripts\
-    - run.ps1
+    - [run.ps1](https://github.com/qwergram/csa2vmss/wiki/run.ps1)
     - unzip.ps1
     - webrole.ps1
     - workerrole.ps1
@@ -26,6 +26,6 @@ This wiki documents the code and some other things.
     - solution_parser.py
     - util.py
 - templates\
-- main.cmd
+- [main.cmd](https://github.com/qwergram/csa2vmss/wiki/run.ps1)
 - prescript.cmd
 
