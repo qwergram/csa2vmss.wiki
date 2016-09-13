@@ -1,0 +1,2 @@
+# What is it
+This script is a shortcut for the command: `%windir%\system32\sysprep\sysprep.exe /generalize /oobe /shutdown` and is installed via `main.cmd` onto the VMs created under `C:\sysprepme.cmd`.
