@@ -4,7 +4,7 @@ This wiki documents the code and some other things.
 
 # Index
 - cmdscripts\
-    - create_gold_vhd.cmd
+    - [create_gold_vhd.cmd](https://github.com/qwergram/csa2vmss/wiki/create_gold_vhd.cmd)
 - psscripts\
     - run.ps1
     - unzip.ps1
